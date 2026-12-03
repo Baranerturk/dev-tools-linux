@@ -1,0 +1,13 @@
+=== WORKSPACE PERMISSIONS ===
+total 24
+drwxrwxr-x 3 berturk berturk 4096 Dec  3 12:10 .
+drwxrwxr-x 4 berturk berturk 4096 Dec  3 12:18 ..
+-rw------- 1 berturk berturk  150 Dec  3 12:10 .secrets.env
+-rwxr-xr-x 1 berturk berturk   88 Dec  3 12:10 deploy.sh
+drwxr-xr-x 2 berturk berturk 4096 Dec  3 12:10 locked_dir
+-rw-r--r-- 1 berturk berturk  141 Dec  3 12:17 readonly_note.txt
+=== WEB ROOT PERMISSIONS ===
+total 12
+drwxr-xr-x 2 berturk berturk 4096 Dec  3 13:34 .
+drwxr-xr-x 4 root    root    4096 Dec  3 13:33 ..
+-rw-r--r-- 1 berturk berturk  290 Dec  3 13:34 index.html

@@ -1,0 +1,18 @@
+=== NGINX VERSION ===
+nginx version: nginx/1.28.3 (Ubuntu)
+=== SYSTEMD STATUS ===
+is-active: active
+is-enabled: enabled
+=== LISTENING PORT 8080 ===
+tcp   LISTEN 0      511          0.0.0.0:8080      0.0.0.0:*   
+=== RECENT JOURNALCTL LOGS ===
+Dec 03 13:28:28 T04-berturk systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 13:28:28 T04-berturk systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 13:30:22 T04-berturk systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 13:30:22 T04-berturk systemd[1]: nginx.service: Deactivated successfully.
+Dec 03 13:30:22 T04-berturk systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 13:30:58 T04-berturk systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 13:30:58 T04-berturk systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 03 13:38:40 T04-berturk systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 13:38:40 T04-berturk nginx[6623]: 2026/12/03 13:38:40 [notice] 6623#6623: signal process started
+Dec 03 13:38:40 T04-berturk systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.
